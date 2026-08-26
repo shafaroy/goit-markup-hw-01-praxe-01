@@ -1,0 +1,511 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #faf9fc;
+  color: #3d4864;
+}
+
+/* HEADER */
+
+.header {
+  background: linear-gradient(135deg, #f9dfe5 0%, #eef0ff 45%, #e5f2ed 100%);
+}
+
+.navigation {
+  padding: 20px;
+}
+
+.menu-links {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #3d4864;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.navigation a:hover {
+  color: #e67d9a;
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: #3d4864;
+}
+
+/* HERO */
+
+.hero {
+  padding: 70px 60px;
+  background: linear-gradient(100deg, #f6dfe5 0%, #e8e8f5 45%, #dceef0 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 330px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.hero-text {
+  max-width: 750px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  color: #34443a;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #55635a;
+  line-height: 1.6;
+}
+
+.hero-image img {
+  width: 230px;
+  max-width: 100%;
+  display: block;
+}
+
+header h1 {
+  max-width: 700px;
+  margin: 0 auto 20px;
+  font-size: 48px;
+  line-height: 1.15;
+  color: #3d4864;
+}
+
+header p {
+  font-size: 20px;
+  color: #5d6780;
+}
+
+/* MAIN */
+
+main {
+  width: 100%;
+  padding: 0;
+}
+
+section {
+  text-align: center;
+}
+
+.section-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+section h2 {
+  font-size: 36px;
+  margin-bottom: 18px;
+  color: #3d4864;
+}
+
+section p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.section-intro,
+.about-intro {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  color: #5d6780;
+}
+
+/* SPOLEČNÉ KARTY */
+
+.about-card,
+.tutoring-card,
+.integration-card,
+.parents-card,
+.contact-card {
+  background-color: rgba(255, 255, 255, 0.75);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 25px rgba(99, 112, 150, 0.1);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.about-card:hover,
+.tutoring-card:hover,
+.integration-card:hover,
+.parents-card:hover,
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(99, 112, 150, 0.16);
+}
+
+.about-card h3,
+.tutoring-card h3,
+.integration-card h3,
+.parents-card h3,
+.contact-card h3 {
+  margin-bottom: 15px;
+  color: #46516d;
+}
+
+/* O PROJEKTU */
+
+.about {
+  padding: 85px 20px;
+  background: linear-gradient(180deg, #fffdf9 0%, #fff7f2 100%);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.about-card {
+  padding: 32px 25px;
+}
+
+.about-card h3 {
+  font-size: 21px;
+}
+
+/* DOUČOVÁNÍ */
+
+.tutoring {
+  padding: 85px 20px;
+  background: linear-gradient(135deg, #eef8f8 0%, #edf2ff 50%, #fff5e9 100%);
+}
+
+.tutoring-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.tutoring-card {
+  padding: 32px;
+}
+
+.tutoring-card h3 {
+  font-size: 21px;
+}
+
+/* INTEGRAČNÍ PODPORA */
+
+.integration {
+  padding: 85px 20px;
+  background: linear-gradient(135deg, #fff9f1 0%, #f8f0fa 50%, #eef5ff 100%);
+}
+
+.integration-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.integration-card {
+  padding: 32px 25px;
+}
+
+.integration-card h3 {
+  font-size: 21px;
+}
+
+/* PRO RODIČE */
+
+.parents {
+  padding: 85px 20px;
+  background: linear-gradient(135deg, #eef8f7 0%, #f5f0ff 50%, #fff5f7 100%);
+}
+
+.parents-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.parents-card {
+  padding: 32px;
+}
+
+.parents-card h3 {
+  font-size: 21px;
+}
+
+/* PŘIHLÁŠENÍ */
+
+.registration {
+  padding: 85px 20px;
+  background: linear-gradient(135deg, #fff2f5 0%, #f4efff 50%, #eef5ff 100%);
+}
+
+.registration-form {
+  max-width: 750px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-message {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #46516d;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e1dfea;
+  border-radius: 10px;
+  font: inherit;
+  color: #3d4864;
+  background-color: rgba(255, 255, 255, 0.85);
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #b7a7dd;
+  box-shadow: 0 0 0 3px rgba(183, 167, 221, 0.2);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.registration button {
+  grid-column: 1 / -1;
+  justify-self: center;
+  border: none;
+  border-radius: 10px;
+  padding: 16px 32px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(90deg, #e989a3, #df7191);
+  color: #ffffff;
+  box-shadow: 0 6px 15px rgba(223, 113, 145, 0.25);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.registration button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 20px rgba(223, 113, 145, 0.35);
+}
+
+/* KONTAKT */
+
+.contact {
+  padding: 85px 20px;
+  background: linear-gradient(135deg, #f1efff 0%, #eef6ff 50%, #fdf5eb 100%);
+}
+
+.contact-content {
+  max-width: 900px;
+  margin: 45px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.contact-card {
+  padding: 35px;
+}
+
+.contact-card h3 {
+  font-size: 22px;
+}
+
+.contact-card p {
+  margin-bottom: 12px;
+}
+
+/* FOOTER */
+
+.footer {
+  background: linear-gradient(135deg, #8f91c9, #9b95d0, #a99ed8);
+  color: #ffffff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.footer h3 {
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+.footer p {
+  line-height: 1.6;
+}
+
+.footer-copy {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .about-content,
+  .integration-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navigation {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 20px;
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .menu-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 20px;
+    background-color: #f5eff8;
+    text-align: center;
+    gap: 15px;
+    z-index: 10;
+    box-shadow: 0 8px 20px rgba(99, 112, 150, 0.12);
+  }
+
+  .menu-links.active {
+    display: flex;
+  }
+
+  header h1 {
+    font-size: 40px;
+  }
+}
+
+/* MOBIL */
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero-content {
+    min-height: auto;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  .hero-image img {
+    width: 150px;
+  }
+
+  header h1 {
+    font-size: 32px;
+  }
+
+  header p {
+    font-size: 17px;
+  }
+
+  section h2 {
+    font-size: 30px;
+  }
+
+  .about-content,
+  .tutoring-content,
+  .integration-content,
+  .parents-content,
+  .contact-content,
+  .registration-form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-message,
+  .registration button {
+    grid-column: auto;
+  }
+
+  .about,
+  .tutoring,
+  .integration,
+  .parents,
+  .registration,
+  .contact {
+    padding: 65px 15px;
+  }
+
+  .about-card,
+  .tutoring-card,
+  .integration-card,
+  .parents-card,
+  .contact-card {
+    padding: 28px 20px;
+  }
+
+  .section-intro,
+  .about-intro {
+    margin-bottom: 35px;
+  }
+}
